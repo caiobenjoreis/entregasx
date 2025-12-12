@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entregas X</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --primary: #ea580c;
+      /* Default Orange-600 */
+      --primary-rgb: 234, 88, 12;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      background: #09090b;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 4px;
+      border: 1px solid #09090b;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--primary);
+    }
+
+    .text-primary {
+      color: var(--primary);
+    }
+
+    .bg-primary {
+      background-color: var(--primary);
+    }
+
+    .border-primary {
+      border-color: var(--primary);
+    }
+
+    .ring-primary {
+      --tw-ring-color: var(--primary);
+    }
+
+    .bg-primary-soft {
+      background-color: rgba(var(--primary-rgb), 0.15);
+    }
+
+    .text-primary-dark {
+      color: color-mix(in srgb, var(--primary), white 10%);
+    }
+  </style>
+
+
+</head>
+
+<body class="bg-zinc-950 text-zinc-100 selection:bg-[var(--primary)] selection:text-white antialiased">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
